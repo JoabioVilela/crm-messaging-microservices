@@ -361,7 +361,8 @@ Como exemplo, há uma métrica chamada `crm_clients_total`, que permite observar
 Para rodar os testes, execute o seguinte comando no raiz do projeto:
   ```bash
   ./mvnw test
-
+  ```
+  
 Resultado:
 
 <img width="1566" height="46" alt="image" src="https://github.com/user-attachments/assets/e52208e7-c14e-4efd-b9fc-d4bb62040218" />
