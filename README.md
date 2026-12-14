@@ -16,6 +16,7 @@
   - [Mensageria](#mensageria)
   - [Relacionamentos](#relacionamentos)
 - [Como Executar](#como-executar)
+- [Testes Automatizados](#testes-automatizados)
 - [Implementações Futuras](#implementações-futuras)
 - [Contato](#contato)
 
@@ -351,6 +352,20 @@ Atribua o nome e porta do serviço prometheus, conforme Docker Compose, ao campo
 Como exemplo, há uma métrica chamada `crm_clients_total`, que permite observar o `Número total de clientes cadastrados`
 
 <img width="1600" height="915" alt="image" src="https://github.com/user-attachments/assets/36d7ca82-28d4-4b00-a6d4-45357c4f3a7a" />
+
+---
+
+
+## Testes Automatizados
+
+Para rodar os testes, execute o seguinte comando no raiz do projeto:
+
+`./mvnw test`
+
+Resultado:
+
+<img width="1566" height="46" alt="image" src="https://github.com/user-attachments/assets/e52208e7-c14e-4efd-b9fc-d4bb62040218" />
+<img width="1566" height="361" alt="image" src="https://github.com/user-attachments/assets/79c507ce-fb02-45a6-bde5-cf52434bb75c" />
 
 ---
 
