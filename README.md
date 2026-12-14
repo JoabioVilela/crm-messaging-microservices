@@ -1,4 +1,6 @@
-# Solução para Gestão de Relacionamento com o Cliente (Customer Relationship Management, CRM). Um Sistema Distribuído baseado em Arquitetura de Microsserviços, Backend Java API RESTful, Mensageria, Pipeline CI/CD, Monitoramento, Observabilidade, etc)
+# CRM - Gestão do Relacionamento com o Cliente
+
+## Solução para Gestão de Relacionamento com o Cliente (Customer Relationship Management, CRM). Um Sistema Distribuído baseado em Arquitetura de Microsserviços, Backend Java API RESTful, Mensageria, Pipeline CI/CD, Monitoramento, Observabilidade, etc)
 
 ## Demonstração de funcionamento
 <img width="1849" height="1077" alt="image" src="https://github.com/user-attachments/assets/92e533c8-58f7-4379-8e1b-197be4d6c7bf" />
@@ -14,7 +16,7 @@
   - [Mensageria](#mensageria)
   - [Relacionamentos](#relacionamentos)
 - [Como Executar](#como-executar)
-- [Recursos Adicionais](#recursos-adicionais)
+- [Testes Automatizados](#testes-automatizados)
 - [Implementações Futuras](#implementações-futuras)
 - [Contato](#contato)
 
@@ -354,7 +356,28 @@ Como exemplo, há uma métrica chamada `crm_clients_total`, que permite observar
 ---
 
 
-## Próximas implementações
+## Testes Automatizados
+
+O projeto utiliza **JUnit 5**, **Mockito** e **AssertJ** para implementação de testes automatizados, verificando regras de negócio, comportamentos dos serviços, interações entre dependências e tratamento de exceções.
+
+**Executando os testes**
+
+Na raiz do projeto, execute:
+  ```bash
+  ./mvnw test
+  ```
+  
+**Resultado da execução**
+
+A última execução apresentou os seguintes resultados:
+
+<img width="1566" height="46" alt="image" src="https://github.com/user-attachments/assets/e52208e7-c14e-4efd-b9fc-d4bb62040218" />
+<img width="1566" height="361" alt="image" src="https://github.com/user-attachments/assets/79c507ce-fb02-45a6-bde5-cf52434bb75c" />
+
+---
+
+
+## Implementações Futuras
 
 - Frontend com Angular ou React.js
 
@@ -364,16 +387,6 @@ Como exemplo, há uma métrica chamada `crm_clients_total`, que permite observar
     - Relatórios;
     - Análise Preditiva;
     - Outros.
-
----
-
-## Sugestão de artigos texto para leituras educativas
-
-[O que é, para que serve e o valor do CRM](https://medium.com/guia-empreendedor/o-que-%C3%A9-para-que-serve-e-o-valor-do-crm-ca012e2cbd58)
-
-[Gestão de relacionamento com o cliente](https://pt.wikipedia.org/wiki/Gest%C3%A3o_de_relacionamento_com_o_cliente)
-
-[Sistemas Distribuídos: Conceito e Definições](https://medium.com/sicreditech/sistemas-distribu%C3%ADdos-conceito-e-defini%C3%A7%C3%B5es-f2baa4efc88d)
 
 ---
 
