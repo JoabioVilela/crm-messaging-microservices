@@ -358,12 +358,18 @@ Como exemplo, há uma métrica chamada `crm_clients_total`, que permite observar
 
 ## Testes Automatizados
 
-Para rodar os testes automatizados, execute o seguinte comando no raiz do projeto:
+O projeto utiliza **JUnit 5**, **Mockito** e **AssertJ** para implementação de testes automatizados, verificando regras de negócio, comportamentos dos serviços, interações entre dependências e tratamento de exceções.
+
+**Executando os testes**
+
+Na raiz do projeto, execute:
   ```bash
   ./mvnw test
   ```
   
-Resultado:
+**Resultado da execução**
+
+A última execução apresentou os seguintes resultados:
 
 <img width="1566" height="46" alt="image" src="https://github.com/user-attachments/assets/e52208e7-c14e-4efd-b9fc-d4bb62040218" />
 <img width="1566" height="361" alt="image" src="https://github.com/user-attachments/assets/79c507ce-fb02-45a6-bde5-cf52434bb75c" />
