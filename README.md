@@ -358,7 +358,7 @@ Como exemplo, há uma métrica chamada `crm_clients_total`, que permite observar
 
 ## Testes Automatizados
 
-Para rodar os testes, execute o seguinte comando no raiz do projeto:
+Para rodar os testes automatizados, execute o seguinte comando no raiz do projeto:
   ```bash
   ./mvnw test
   ```
