@@ -2,9 +2,6 @@
 
 ## Solução para Gestão de Relacionamento com o Cliente (Customer Relationship Management, CRM). Um Sistema Distribuído baseado em Arquitetura de Microsserviços, Backend Java API RESTful, Mensageria, Pipeline CI/CD, Monitoramento, Observabilidade, etc)
 
-## Demonstração de funcionamento
-<img width="1849" height="1077" alt="image" src="https://github.com/user-attachments/assets/92e533c8-58f7-4379-8e1b-197be4d6c7bf" />
-
 ## Visão Geral da Arquitetura
 
 O diagrama a seguir apresenta a arquitetura da solução, destacando seus principais componentes, microsserviços, fluxos de comunicação, infraestrutura de mensageria, camada de persistência e recursos de observabilidade.
@@ -17,6 +14,10 @@ A solução adota uma arquitetura baseada em microsserviços, utilizando **Java,
 
 - **Linha contínua:** fluxo direto de execução, chamada, delegação ou processamento entre componentes.
 - **Linha pontilhada:** relacionamento indireto, integração, responsabilidade complementar ou fluxo de dados entre componentes.
+
+
+## Demonstração de funcionamento
+<img width="1849" height="1077" alt="image" src="https://github.com/user-attachments/assets/92e533c8-58f7-4379-8e1b-197be4d6c7bf" />
 
 ## Índice
 
