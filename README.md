@@ -5,6 +5,14 @@
 ## Demonstração de funcionamento
 <img width="1849" height="1077" alt="image" src="https://github.com/user-attachments/assets/92e533c8-58f7-4379-8e1b-197be4d6c7bf" />
 
+## Visão Geral da Arquitetura
+
+O diagrama a seguir apresenta a arquitetura da solução, destacando seus principais componentes, microsserviços, fluxos de comunicação, infraestrutura de mensageria, camada de persistência e recursos de observabilidade.
+
+A solução adota uma arquitetura baseada em microsserviços, utilizando **Java, Spring Boot, RabbitMQ, MySQL, Prometheus e Grafana**, com foco em modularidade, comunicação assíncrona, persistência de dados e monitoramento da aplicação.
+
+<img width="4196" height="7972" alt="joabiovilela-crm-messaging-microservices-diagram" src="https://github.com/user-attachments/assets/db3915ad-8a37-47c8-a2f5-f6abc17807a7" />
+
 ## Índice
 
 - [Descrição](#descrição)
