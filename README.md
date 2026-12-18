@@ -13,6 +13,11 @@ A solução adota uma arquitetura baseada em microsserviços, utilizando **Java,
 
 <img width="4196" height="7972" alt="joabiovilela-crm-messaging-microservices-diagram" src="https://github.com/user-attachments/assets/db3915ad-8a37-47c8-a2f5-f6abc17807a7" />
 
+### Legenda
+
+- **Linha contínua:** fluxo direto de execução, chamada, delegação ou processamento entre componentes.
+- **Linha pontilhada:** relacionamento indireto, integração, responsabilidade complementar ou fluxo de dados entre componentes.
+
 ## Índice
 
 - [Descrição](#descrição)
