@@ -21,19 +21,21 @@ A solução adota uma arquitetura baseada em microsserviços, utilizando **Java,
 
 ## Índice
 
+- [Visão Geral da Arquitetura](#visão-geral-da-arquitetura)
+- [Demonstração de funcionamento](#demonstração-de-funcionamento)
 - [Descrição](#descrição)
 - [Endpoints da API](#endpoints-da-api)
+- [Autenticação e Credenciais de Acesso](#autenticação-e-credenciais-de-acesso)
 - [Tecnologias e Ferramentas](#tecnologias-e-ferramentas)
 - [Estrutura do Projeto](#estrutura-do-projeto)
   - [Configuração](#configuração)
-  - [Requisito](#Requisito)
+  - [Requisito](#requisito)
   - [Mensageria](#mensageria)
   - [Relacionamentos](#relacionamentos)
 - [Como Executar](#como-executar)
 - [Testes Automatizados](#testes-automatizados)
 - [Implementações Futuras](#implementações-futuras)
 - [Contato](#contato)
-
 
 
 ## Descrição
@@ -225,6 +227,30 @@ DELETE http://localhost:9091/api/clients/3
 | `id` | `3` |
 
 > **Documentação interativa:** para visualizar os contratos da API e testar os endpoints, acesse o [Swagger UI](http://localhost:9091/swagger-ui/index.html).
+
+---
+
+
+## Autenticação e Credenciais de Acesso
+
+A API utiliza **Spring Security** com autenticação HTTP Basic. Os usuários são armazenados em memória (`InMemoryUserDetailsManager`), com credenciais predefinidas para fins de demonstração.
+
+### Usuários disponíveis
+
+| Usuário | Senha | Perfil |
+|---|---|---|
+| `user1` | `password1` | USER |
+| `user2` | `password2` | ADMIN |
+
+### Como autenticar
+
+Ao realizar requisições aos endpoints protegidos, informe as credenciais utilizando o mecanismo **Basic Auth**.
+
+**Exemplo com cURL:**
+
+```bash
+curl -u user1:password1 http://localhost:9091/api/clients
+```
 
 ---
 
