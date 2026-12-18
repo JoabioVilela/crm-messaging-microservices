@@ -1,6 +1,6 @@
 # CRM - Gestão do Relacionamento com o Cliente
 
-## Solução para Gestão de Relacionamento com o Cliente (Customer Relationship Management, CRM). Um Sistema Distribuído baseado em Arquitetura de Microsserviços, Backend Java API RESTful, Mensageria, Pipeline CI/CD, Monitoramento, Observabilidade, etc)
+## Sistema distribuído baseado em arquitetura de microsserviços, desenvolvido com Java e Spring Boot, com comunicação assíncrona via RabbitMQ, infraestrutura containerizada, CI/CD e recursos de monitoramento e observabilidade.
 
 ## Visão Geral da Arquitetura
 
