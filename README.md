@@ -229,37 +229,57 @@ DELETE http://localhost:9091/api/clients/3
 ---
 
 
-## Tecnologias e Ferramentas:
+## Tecnologias e Ferramentas
 
-- **Java 21**
+**Linguagem**
+- Java 21
 
-- **Java 17**
+**Framework e Componentes Spring**
+- Spring Boot 3.4.13
+- Spring Web
+- Spring Security
+- Spring Data JPA
+- Spring Validation
+- Hibernate
 
-- **Spring Framework**
+**Persistência de Dados**
+- MySQL
 
-- **Spring Boot**
+**Mensageria e Resiliência**
+- RabbitMQ
+- Spring AMQP
+- Spring Retry
 
-- **Observabilidade (O11y)**
+**API e Documentação**
+- RESTful API
+- Springdoc OpenAPI
+- Swagger UI
+- Jackson
 
-- **Grafana**
+**Monitoramento, Observabilidade e Logging**
+- Spring Boot Actuator
+- Micrometer
+- Prometheus
+- Grafana
+- Log4j2
 
-- **Prometheus**
+**Testes Automatizados**
+- JUnit 5
+- Mockito
+- AssertJ
 
-- **RabbitMQ**
+**Infraestrutura, DevOps e Orquestração**
+- Docker
+- Docker Compose
+- Jenkins
+- Kubernetes
 
-- **Docker**
+**Build e Gerenciamento de Dependências**
+- Apache Maven
+- Maven Wrapper
 
-- **Jenkins**
-
-- **Swagger UI**
-
-- **Maven**
-
-- **Hibernate**
-
-- **MySQL**
-
-- **Kubernetes**
+**Bibliotecas Auxiliares**
+- Lombok
 
 ---
 
